@@ -1,6 +1,14 @@
 **Welcome to the iot-dashboard wiki!**
 
-To get a basic overview of the code and architecture, just read about the Basic Concepts below. If you plan to host an own instance of the iot-dashboard please have a look into our [Security](https://github.com/Niondir/iot-dashboard/wiki/Security) page.
+The wiki provides documentation and information about the following Topics:
+* Hosting the iot-dashboard
+* Plugin Development 
+* Contributing to the dashboard core codebase (this git repo)
+* Basic Concepts & Architecture
+* [Security](https://github.com/Niondir/iot-dashboard/wiki/Security) related topics
+
+# Hosting the iot-Dashboard
+If you plan to host an own instance of the iot-dashboard please have a look into our [Security](https://github.com/Niondir/iot-dashboard/wiki/Security) page.
 
 # Plugin Development
 The iot-dashboard is build to provide an easy and flexible API for extensions to cover custom usecases. To get started with Plugin Development you should have a understanding of the Basic Concepts (see below) and than read about the [Datasource API](https://github.com/Niondir/iot-dashboard/wiki/Datasource-API) and [Widget API](https://github.com/Niondir/iot-dashboard/wiki/Widget-API) to learn how to build your first plugin.
@@ -8,7 +16,7 @@ The iot-dashboard is build to provide an easy and flexible API for extensions to
 # Contributing
 All contributions to the core are very welcome. To get started with writing code for the Dashboard core you need a good understanding of the Basic Concepts (see below) and follow the Coding Guidelines (see blow).
 
-# Basic Concepts
+# Basic Concepts & Architecture
 A basic overview of the concepts and ideas behind the Dashboard.
 
 Not all Concepts are implemented yet. Not implemented concepts might change in future.
