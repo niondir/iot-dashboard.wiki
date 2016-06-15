@@ -1,6 +1,6 @@
 **Welcome to the iot-dashboard wiki!**
 
-To get a basic overview of the code and architecture, just read about the Basic Concepts below.
+To get a basic overview of the code and architecture, just read about the Basic Concepts below. If you plan to host an own instance of the iot-dashboard please have a look into our [Security](https://github.com/Niondir/iot-dashboard/wiki/Security) page.
 
 # Plugin Development
 The iot-dashboard is build to provide an easy and flexible API for extensions to cover custom usecases. To get started with Plugin Development you should have a understanding of the Basic Concepts (see below) and than read about the [Datasource API](https://github.com/Niondir/iot-dashboard/wiki/Datasource-API) and [Widget API](https://github.com/Niondir/iot-dashboard/wiki/Widget-API) to learn how to build your first plugin.
