@@ -8,7 +8,7 @@ The wiki provides documentation and information about the following Topics:
 * [Security](https://github.com/Niondir/iot-dashboard/wiki/Security) related topics
 
 # Hosting the iot-Dashboard
-If you plan to host an own instance of the iot-dashboard please have a look into our [Security](https://github.com/Niondir/iot-dashboard/wiki/Security) page.
+If you plan to host an own instance of the iot-dashboard please have a look into our [Security](https://github.com/Niondir/iot-dashboard/wiki/Security) page. A documentation on how to setup your own instance on a server might follow in future and will require some additional work on the Dashboard before (e.g. providing a npm module, having stable releases, etc.).
 
 # Plugin Development
 The iot-dashboard is build to provide an easy and flexible API for extensions to cover custom usecases. To get started with Plugin Development you should have a understanding of the Basic Concepts (see below) and than read about the [Datasource API](https://github.com/Niondir/iot-dashboard/wiki/Datasource-API) and [Widget API](https://github.com/Niondir/iot-dashboard/wiki/Widget-API) to learn how to build your first plugin.
