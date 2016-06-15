@@ -1,4 +1,4 @@
-Welcome to the iot-dashboard wiki!
+**Welcome to the iot-dashboard wiki!**
 
 To get a basic overview of the code and architecture, just read about the Basic Concepts below.
 
