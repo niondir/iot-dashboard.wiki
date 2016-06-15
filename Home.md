@@ -4,6 +4,7 @@ The wiki provides documentation and information about the following Topics:
 * Hosting the iot-dashboard
 * Contributing to the dashboard core codebase (this git repo)
 * Basic Concepts & Architecture
+* Coding Guidelines
 * [Plugin Development](https://github.com/Niondir/iot-dashboard/wiki/Plugin-Development)
 * [Security](https://github.com/Niondir/iot-dashboard/wiki/Security) related topics
 
